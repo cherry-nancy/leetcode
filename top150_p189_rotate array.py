@@ -23,7 +23,7 @@ class Solution:
 
 
 class Solution:
-    def rotate(self, nums: List[int], k: int) -> None:
+    def rotate(self, nums: list[int], k: int) -> None:
         if not nums:
             return
 
