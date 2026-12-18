@@ -10,8 +10,8 @@
 ###############################################################################################
 class Solution:
     def removeElement(self, nums: List[int], val: int) -> int:
-        i = 0
-        for j in range(len(nums)):
+        i = 0  # for writer
+        for j in range(len(nums)): # for reader
             if nums[j] == val:
                 continue
             else:
