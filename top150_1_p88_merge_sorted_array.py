@@ -56,3 +56,4 @@ class Solution:
 # Because if nums2 is exhausted first, the remaining elements in nums1 are already in place, so no more work is 
 # needed.
 # if nums1 is exhausted first, we need to copy over the numbers from nums2 into nums1.
+# I will use second solution.
