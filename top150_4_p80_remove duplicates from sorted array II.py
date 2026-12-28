@@ -33,9 +33,9 @@ class Solution:
 
 class Solution:
     def removeDuplicates(self, nums: List[int]) -> int:
-        i = 0
+        i = 0 # writer pointer
 
-        for num in nums:
+        for num in nums: # reader pointer
             if i < 2 or num != nums[i - 2]:
                 nums[i] = num
                 i += 1
@@ -43,3 +43,4 @@ class Solution:
         return i
 # TC: O(n)
 # SC: O(1)
+# Use this solution

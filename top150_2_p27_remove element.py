@@ -20,6 +20,7 @@ class Solution:
         return i 
 # TC: O(n), for loop executes exactly n times, others are all o(1) operations.
 # SC: O(1), only two variables are used.
+# Choose this one.
 
 
 
